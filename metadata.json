@@ -1,0 +1,5 @@
+{
+  "name": "SonicAdapt: Adaptive Volume Dashboard",
+  "description": "Real-time noise simulation and adaptive volume compensation dashboard featuring SMA filtering and RMS loudness calculation.",
+  "requestFramePermissions": []
+}
